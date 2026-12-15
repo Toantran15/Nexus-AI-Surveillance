@@ -1,0 +1,794 @@
+[
+  {
+    "video": "16.avi",
+    "frames": 740,
+    "alert_frames": 186,
+    "alert_ratio": 0.2514,
+    "first_alert_frame": 495,
+    "reasons": {
+      "BICYCLE": 186
+    },
+    "events": [
+      {
+        "frame": 495,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              388,
+              155,
+              410,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 496,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              388,
+              155,
+              410,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 497,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              388,
+              155,
+              410,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 498,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              388,
+              155,
+              410,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 499,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              388,
+              155,
+              410,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 500,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              383,
+              159,
+              408,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 501,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              383,
+              159,
+              408,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 502,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              383,
+              159,
+              408,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 503,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              383,
+              159,
+              408,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 504,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              383,
+              159,
+              408,
+              219
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 510,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              358,
+              174,
+              407,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 511,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              358,
+              174,
+              407,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 512,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              358,
+              174,
+              407,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 513,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              358,
+              174,
+              407,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 514,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              358,
+              174,
+              407,
+              220
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 525,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              274,
+              119,
+              325,
+              224
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              317,
+              176,
+              344,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 526,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              274,
+              119,
+              325,
+              224
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              317,
+              176,
+              344,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 527,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              274,
+              119,
+              325,
+              224
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              317,
+              176,
+              344,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 528,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              274,
+              119,
+              325,
+              224
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              317,
+              176,
+              344,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 529,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              274,
+              119,
+              325,
+              224
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              317,
+              176,
+              344,
+              221
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 540,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              316,
+              120,
+              368,
+              227
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              306,
+              167,
+              346,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 541,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              316,
+              120,
+              368,
+              227
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              306,
+              167,
+              346,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 542,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              316,
+              120,
+              368,
+              227
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              306,
+              167,
+              346,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 543,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              316,
+              120,
+              368,
+              227
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              306,
+              167,
+              346,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 544,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 0,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              316,
+              120,
+              368,
+              227
+            ]
+          },
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              306,
+              167,
+              346,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 550,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              54,
+              181,
+              98,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 551,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              54,
+              181,
+              98,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 552,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              54,
+              181,
+              98,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 553,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              54,
+              181,
+              98,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 554,
+        "score": 0.25,
+        "person_count": 1,
+        "reasons": [
+          "BICYCLE"
+        ],
+        "detections": [
+          {
+            "track_id": -1,
+            "cls_id": 1,
+            "reason": "BICYCLE",
+            "speed_norm": 0.0,
+            "box": [
+              54,
+              181,
+              98,
+              228
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

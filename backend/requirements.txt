@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+opencv-python
+python-multipart
+numpy
+# Bỏ comment 2 dòng dưới khi có file model trong thư mục models/
+torch
+torchvision
+ultralytics

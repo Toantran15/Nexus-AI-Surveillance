@@ -1,0 +1,4 @@
+# File này đánh dấu thư mục models/ để Git không bỏ qua thư mục rỗng.
+# Đặt các file model vào đây:
+#   - yolov8n.pt       (tải từ: https://github.com/ultralytics/assets/releases)
+#   - autoencoder.pth  (xuất ra từ Google Colab sau khi train xong)

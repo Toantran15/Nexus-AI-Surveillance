@@ -1,0 +1,51 @@
+[YOLO] OK - Model loaded: G:\DoAn_XLA_Nhom11\backend\core\..\models\yolov8n.pt
+[ANOMALY] OK - AutoEncoder loaded: G:\DoAn_XLA_Nhom11\backend\core\..\models\autoencoder.pth (device=cpu)
+[DATABASE] SQLite database initialized successfully.
+INFO:     127.0.0.1:52390 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52409 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52410 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "POST /upload-video HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52445 - "GET /video-feed?sharpen_level=0&enable_clahe=false&enable_denoise=false&interpolation=linear&anomaly_threshold=0.08&alert_threshold=0.55&heatmap_alpha=0.25&enable_detail_enhance=false&target_width=512&classes=0&mode=academic&roi_zone=fence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+[ALERT] Email skipped. Set ALERT_SMTP_USER, ALERT_SMTP_PASSWORD, ALERT_EMAIL_TO.
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+[ALERT] Email skipped. Set ALERT_SMTP_USER, ALERT_SMTP_PASSWORD, ALERT_EMAIL_TO.
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /stats HTTP/1.1" 200 OK

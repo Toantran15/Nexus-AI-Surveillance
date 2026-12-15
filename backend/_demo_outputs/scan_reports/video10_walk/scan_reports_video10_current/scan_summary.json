@@ -1,0 +1,675 @@
+[
+  {
+    "video": "10.avi",
+    "frames": 841,
+    "alert_frames": 397,
+    "alert_ratio": 0.4721,
+    "first_alert_frame": 15,
+    "reasons": {
+      "RUN": 135,
+      "THROW": 292
+    },
+    "events": [
+      {
+        "frame": 15,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0065,
+            "box": [
+              495,
+              102,
+              579,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0065,
+            "box": [
+              495,
+              102,
+              579,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 17,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0065,
+            "box": [
+              495,
+              102,
+              579,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0065,
+            "box": [
+              495,
+              102,
+              579,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 19,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0065,
+            "box": [
+              495,
+              102,
+              579,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0046,
+            "box": [
+              482,
+              101,
+              558,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 21,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0046,
+            "box": [
+              482,
+              101,
+              558,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0046,
+            "box": [
+              482,
+              101,
+              558,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 23,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0046,
+            "box": [
+              482,
+              101,
+              558,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0046,
+            "box": [
+              482,
+              101,
+              558,
+              275
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 25,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.007,
+            "box": [
+              464,
+              102,
+              525,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.007,
+            "box": [
+              464,
+              102,
+              525,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 27,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.007,
+            "box": [
+              464,
+              102,
+              525,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.007,
+            "box": [
+              464,
+              102,
+              525,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 29,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.007,
+            "box": [
+              464,
+              102,
+              525,
+              276
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0052,
+            "box": [
+              439,
+              104,
+              512,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0052,
+            "box": [
+              439,
+              104,
+              512,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0052,
+            "box": [
+              439,
+              104,
+              512,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0052,
+            "box": [
+              439,
+              104,
+              512,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0052,
+            "box": [
+              439,
+              104,
+              512,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0064,
+            "box": [
+              423,
+              104,
+              481,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0064,
+            "box": [
+              423,
+              104,
+              481,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0064,
+            "box": [
+              423,
+              104,
+              481,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0064,
+            "box": [
+              423,
+              104,
+              481,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0064,
+            "box": [
+              423,
+              104,
+              481,
+              277
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0071,
+            "box": [
+              389,
+              104,
+              463,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0071,
+            "box": [
+              389,
+              104,
+              463,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0071,
+            "box": [
+              389,
+              104,
+              463,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 43,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0071,
+            "box": [
+              389,
+              104,
+              463,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "RUN"
+        ],
+        "detections": [
+          {
+            "track_id": 2,
+            "cls_id": 0,
+            "reason": "RUN",
+            "speed_norm": 0.0071,
+            "box": [
+              389,
+              104,
+              463,
+              278
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

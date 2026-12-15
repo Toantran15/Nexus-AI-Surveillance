@@ -1,0 +1,699 @@
+[
+  {
+    "video": "20.avi",
+    "frames": 273,
+    "alert_frames": 184,
+    "alert_ratio": 0.674,
+    "first_alert_frame": 90,
+    "reasons": {
+      "THROW": 158,
+      "THROW_MOTION": 78
+    },
+    "events": [
+      {
+        "frame": 90,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0046,
+            "box": [
+              308,
+              122,
+              350,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 91,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0046,
+            "box": [
+              308,
+              122,
+              350,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 92,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0046,
+            "box": [
+              308,
+              122,
+              350,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 93,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0046,
+            "box": [
+              308,
+              122,
+              350,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 94,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0046,
+            "box": [
+              308,
+              122,
+              350,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 95,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 96,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0049,
+            "box": [
+              326,
+              106,
+              364,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 97,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0049,
+            "box": [
+              326,
+              106,
+              364,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 98,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0049,
+            "box": [
+              326,
+              106,
+              364,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 99,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0049,
+            "box": [
+              326,
+              106,
+              364,
+              224
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 100,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 15,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0033,
+            "box": [
+              396,
+              114,
+              438,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 101,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 15,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0033,
+            "box": [
+              396,
+              114,
+              438,
+              227
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 102,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 15,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0033,
+            "box": [
+              396,
+              114,
+              438,
+              227
+            ]
+          },
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0066,
+            "box": [
+              352,
+              109,
+              386,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 103,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 15,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0033,
+            "box": [
+              396,
+              114,
+              438,
+              227
+            ]
+          },
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0066,
+            "box": [
+              352,
+              109,
+              386,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 104,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 15,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0033,
+            "box": [
+              396,
+              114,
+              438,
+              227
+            ]
+          },
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0066,
+            "box": [
+              352,
+              109,
+              386,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 105,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 106,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0063,
+            "box": [
+              376,
+              116,
+              408,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 107,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0063,
+            "box": [
+              376,
+              116,
+              408,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 108,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0063,
+            "box": [
+              376,
+              116,
+              408,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 109,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 21,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0063,
+            "box": [
+              376,
+              116,
+              408,
+              225
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 110,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0,
+            "box": [
+              185,
+              111,
+              239,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 111,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0,
+            "box": [
+              185,
+              111,
+              239,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 112,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0,
+            "box": [
+              185,
+              111,
+              239,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 113,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0,
+            "box": [
+              185,
+              111,
+              239,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 114,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.0,
+            "box": [
+              185,
+              111,
+              239,
+              228
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 115,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 116,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.004,
+            "box": [
+              201,
+              111,
+              252,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 117,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.004,
+            "box": [
+              201,
+              111,
+              252,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 118,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.004,
+            "box": [
+              201,
+              111,
+              252,
+              229
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 119,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 32,
+            "cls_id": 0,
+            "reason": "THROW",
+            "speed_norm": 0.004,
+            "box": [
+              201,
+              111,
+              252,
+              229
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

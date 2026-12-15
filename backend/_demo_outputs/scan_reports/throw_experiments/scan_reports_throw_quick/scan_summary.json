@@ -1,0 +1,5581 @@
+[
+  {
+    "video": "01.avi",
+    "frames": 221,
+    "alert_frames": 70,
+    "alert_ratio": 0.3167,
+    "first_alert_frame": 14,
+    "reasons": {
+      "THROW_MOTION": 70
+    },
+    "events": [
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 114,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 116,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 118,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 120,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 122,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 124,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 126,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "02.avi",
+    "frames": 221,
+    "alert_frames": 99,
+    "alert_ratio": 0.448,
+    "first_alert_frame": 6,
+    "reasons": {
+      "THROW_MOTION": 99
+    },
+    "events": [
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "04.avi",
+    "frames": 221,
+    "alert_frames": 106,
+    "alert_ratio": 0.4796,
+    "first_alert_frame": 10,
+    "reasons": {
+      "THROW_MOTION": 106
+    },
+    "events": [
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "05.avi",
+    "frames": 221,
+    "alert_frames": 106,
+    "alert_ratio": 0.4796,
+    "first_alert_frame": 10,
+    "reasons": {
+      "THROW_MOTION": 106
+    },
+    "events": [
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "07.avi",
+    "frames": 221,
+    "alert_frames": 102,
+    "alert_ratio": 0.4615,
+    "first_alert_frame": 18,
+    "reasons": {
+      "THROW_MOTION": 102
+    },
+    "events": [
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 70,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 72,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 74,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 76,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "08.avi",
+    "frames": 36,
+    "alert_frames": 17,
+    "alert_ratio": 0.4722,
+    "first_alert_frame": 4,
+    "reasons": {
+      "THROW_MOTION": 17
+    },
+    "events": [
+      {
+        "frame": 4,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "09.avi",
+    "frames": 221,
+    "alert_frames": 102,
+    "alert_ratio": 0.4615,
+    "first_alert_frame": 16,
+    "reasons": {
+      "THROW_MOTION": 102
+    },
+    "events": [
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 70,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 72,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 74,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "10.avi",
+    "frames": 221,
+    "alert_frames": 81,
+    "alert_ratio": 0.3665,
+    "first_alert_frame": 50,
+    "reasons": {
+      "THROW_MOTION": 81
+    },
+    "events": [
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 70,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 72,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 74,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 76,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 78,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 80,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 82,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 84,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 86,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 88,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 90,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 92,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 94,
+        "score": 0.25,
+        "person_count": 3,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 96,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 98,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 100,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 102,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 104,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 106,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 108,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "11.avi",
+    "frames": 221,
+    "alert_frames": 127,
+    "alert_ratio": 0.5747,
+    "first_alert_frame": 4,
+    "reasons": {
+      "THROW_MOTION": 109,
+      "CUI NGA": 5,
+      "ACTION": 30
+    },
+    "events": [
+      {
+        "frame": 4,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 25,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "CUI NGA"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "CUI NGA",
+            "speed_norm": 0.0013,
+            "box": [
+              306,
+              140,
+              457,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "CUI NGA",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "CUI NGA",
+            "speed_norm": 0.0013,
+            "box": [
+              306,
+              140,
+              457,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 27,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "CUI NGA"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "CUI NGA",
+            "speed_norm": 0.0013,
+            "box": [
+              306,
+              140,
+              457,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "CUI NGA",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "CUI NGA",
+            "speed_norm": 0.0013,
+            "box": [
+              306,
+              140,
+              457,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 29,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "CUI NGA"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "CUI NGA",
+            "speed_norm": 0.0013,
+            "box": [
+              306,
+              140,
+              457,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0014,
+            "box": [
+              312,
+              129,
+              454,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0014,
+            "box": [
+              312,
+              129,
+              454,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0014,
+            "box": [
+              312,
+              129,
+              454,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0014,
+            "box": [
+              312,
+              129,
+              454,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0014,
+            "box": [
+              312,
+              129,
+              454,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.001,
+            "box": [
+              321,
+              123,
+              441,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.001,
+            "box": [
+              321,
+              123,
+              441,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.001,
+            "box": [
+              321,
+              123,
+              441,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.001,
+            "box": [
+              321,
+              123,
+              441,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.001,
+            "box": [
+              321,
+              123,
+              441,
+              268
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0027,
+            "box": [
+              337,
+              107,
+              435,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0027,
+            "box": [
+              337,
+              107,
+              435,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "ACTION",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0027,
+            "box": [
+              337,
+              107,
+              435,
+              267
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 43,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "ACTION"
+        ],
+        "detections": [
+          {
+            "track_id": 350,
+            "cls_id": 0,
+            "reason": "ACTION",
+            "speed_norm": 0.0027,
+            "box": [
+              337,
+              107,
+              435,
+              267
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "video": "12.avi",
+    "frames": 221,
+    "alert_frames": 0,
+    "alert_ratio": 0.0,
+    "first_alert_frame": null,
+    "reasons": {},
+    "events": []
+  },
+  {
+    "video": "13.avi",
+    "frames": 221,
+    "alert_frames": 0,
+    "alert_ratio": 0.0,
+    "first_alert_frame": null,
+    "reasons": {},
+    "events": []
+  },
+  {
+    "video": "14.avi",
+    "frames": 221,
+    "alert_frames": 86,
+    "alert_ratio": 0.3891,
+    "first_alert_frame": 28,
+    "reasons": {
+      "THROW_MOTION": 86
+    },
+    "events": [
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 70,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 72,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 74,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 76,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 78,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 80,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 82,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 84,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 86,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "15.avi",
+    "frames": 221,
+    "alert_frames": 109,
+    "alert_ratio": 0.4932,
+    "first_alert_frame": 4,
+    "reasons": {
+      "THROW_MOTION": 109
+    },
+    "events": [
+      {
+        "frame": 4,
+        "score": 0.25,
+        "person_count": 2,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "16.avi",
+    "frames": 221,
+    "alert_frames": 108,
+    "alert_ratio": 0.4887,
+    "first_alert_frame": 6,
+    "reasons": {
+      "THROW_MOTION": 108
+    },
+    "events": [
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "17.avi",
+    "frames": 221,
+    "alert_frames": 208,
+    "alert_ratio": 0.9412,
+    "first_alert_frame": 12,
+    "reasons": {
+      "THROW_MOTION": 97,
+      "EXERCISE": 206
+    },
+    "events": [
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 15,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              92,
+              79,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              92,
+              79,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 17,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              92,
+              79,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              92,
+              79,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 19,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              92,
+              79,
+              284
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0004,
+            "box": [
+              0,
+              91,
+              81,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 21,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0004,
+            "box": [
+              0,
+              91,
+              81,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0004,
+            "box": [
+              0,
+              91,
+              81,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 23,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0004,
+            "box": [
+              0,
+              91,
+              81,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0004,
+            "box": [
+              0,
+              91,
+              81,
+              283
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 25,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0011,
+            "box": [
+              0,
+              91,
+              73,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0011,
+            "box": [
+              0,
+              91,
+              73,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 27,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0011,
+            "box": [
+              0,
+              91,
+              73,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0011,
+            "box": [
+              0,
+              91,
+              73,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 29,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0011,
+            "box": [
+              0,
+              91,
+              73,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.001,
+            "box": [
+              0,
+              91,
+              66,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.001,
+            "box": [
+              0,
+              91,
+              66,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.001,
+            "box": [
+              0,
+              91,
+              66,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.001,
+            "box": [
+              0,
+              91,
+              66,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.001,
+            "box": [
+              0,
+              91,
+              66,
+              282
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0006,
+            "box": [
+              0,
+              91,
+              62,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0006,
+            "box": [
+              0,
+              91,
+              62,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0006,
+            "box": [
+              0,
+              91,
+              62,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0006,
+            "box": [
+              0,
+              91,
+              62,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0006,
+            "box": [
+              0,
+              91,
+              62,
+              281
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              90,
+              61,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              90,
+              61,
+              280
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0003,
+            "box": [
+              0,
+              90,
+              61,
+              280
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "video": "18.avi",
+    "frames": 221,
+    "alert_frames": 153,
+    "alert_ratio": 0.6923,
+    "first_alert_frame": 6,
+    "reasons": {
+      "THROW_MOTION": 108,
+      "EXERCISE": 40,
+      "ACTION": 50
+    },
+    "events": [
+      {
+        "frame": 6,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 8,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0005,
+            "box": [
+              0,
+              83,
+              67,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 31,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0005,
+            "box": [
+              0,
+              83,
+              67,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0005,
+            "box": [
+              0,
+              83,
+              67,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 33,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0005,
+            "box": [
+              0,
+              83,
+              67,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0005,
+            "box": [
+              0,
+              83,
+              67,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 35,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.003,
+            "box": [
+              0,
+              104,
+              60,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.003,
+            "box": [
+              0,
+              104,
+              60,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 37,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.003,
+            "box": [
+              0,
+              104,
+              60,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.003,
+            "box": [
+              0,
+              104,
+              60,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 39,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.003,
+            "box": [
+              0,
+              104,
+              60,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0009,
+            "box": [
+              0,
+              99,
+              58,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 41,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0009,
+            "box": [
+              0,
+              99,
+              58,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0009,
+            "box": [
+              0,
+              99,
+              58,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 43,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0009,
+            "box": [
+              0,
+              99,
+              58,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0009,
+            "box": [
+              0,
+              99,
+              58,
+              278
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 45,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0008,
+            "box": [
+              0,
+              95,
+              53,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE",
+          "THROW_MOTION"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0008,
+            "box": [
+              0,
+              95,
+              53,
+              279
+            ]
+          }
+        ]
+      },
+      {
+        "frame": 47,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "EXERCISE"
+        ],
+        "detections": [
+          {
+            "track_id": 641,
+            "cls_id": 0,
+            "reason": "EXERCISE",
+            "speed_norm": 0.0008,
+            "box": [
+              0,
+              95,
+              53,
+              279
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "video": "19.avi",
+    "frames": 221,
+    "alert_frames": 64,
+    "alert_ratio": 0.2896,
+    "first_alert_frame": 10,
+    "reasons": {
+      "THROW_MOTION": 64
+    },
+    "events": [
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 10,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 13,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 11,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 12,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "20.avi",
+    "frames": 221,
+    "alert_frames": 124,
+    "alert_ratio": 0.5611,
+    "first_alert_frame": 10,
+    "reasons": {
+      "THROW_MOTION": 106,
+      "CUI NGA": 15,
+      "ACTION": 21
+    },
+    "events": [
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 5,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  },
+  {
+    "video": "21.avi",
+    "frames": 76,
+    "alert_frames": 34,
+    "alert_ratio": 0.4474,
+    "first_alert_frame": 10,
+    "reasons": {
+      "THROW_MOTION": 34
+    },
+    "events": [
+      {
+        "frame": 10,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 12,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 14,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 16,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 18,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 20,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 22,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 24,
+        "score": 0.25,
+        "person_count": 9,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 26,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 28,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 30,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 32,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 34,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 36,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 38,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 40,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 42,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 44,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 46,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 48,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 50,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 52,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 54,
+        "score": 0.25,
+        "person_count": 8,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 56,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 58,
+        "score": 0.25,
+        "person_count": 7,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 60,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 62,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 64,
+        "score": 0.25,
+        "person_count": 6,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 66,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      },
+      {
+        "frame": 68,
+        "score": 0.25,
+        "person_count": 4,
+        "reasons": [
+          "THROW_MOTION"
+        ],
+        "detections": []
+      }
+    ]
+  }
+]

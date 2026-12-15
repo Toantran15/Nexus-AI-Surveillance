@@ -1,0 +1,4 @@
+video,frames,alert_frames,alert_ratio,first_alert_frame,ACTION,RUN,RUN_MOTION,THROW
+11.avi,472,170,0.3602,25,25,15,0,130
+12.avi,1271,235,0.1849,505,30,65,10,140
+14.avi,507,95,0.1874,335,0,55,0,40
